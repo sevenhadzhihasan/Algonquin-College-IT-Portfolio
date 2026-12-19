@@ -88,29 +88,33 @@
 
 ## 6. Service Summary (15 Workloads / 21 Services)
 
-* **Compute & Virtualization (3 services):**
-  1. **Proxmox VE Cluster** (`pve-01` & `pve-02`)
-  2. **High Availability (HA) + Corosync QDevice** (3-vote quorum)
-  3. **Windows 11 Managed Endpoint** (`Win11-Client` for domain & compliance testing)
-* **Networking & Perimeter Security (5 services):**
-  4. **`pfSense-HQ` Firewall & Router** (5 isolated VLANs, ACLs, NAT)
-  5. **`pfSense-Branch` Router** (Remote branch gateway)
-  6. **DHCP Services** (VLAN 30 & VLAN 40)
-  7. **Site-to-Site VPN** (HQ ↔ Branch tunnel)
-  8. **WireGuard Client VPN** (Remote split-tunnel access)
-* **Shared Storage & Backups (5 services):**
-  9. **NFS File Storage** (Shared HA VM storage & bulk files)
-  10. **iSCSI Block Storage** (5 GB LUN)
-  11. **NVMe-oF over Soft-RoCEv2** (5 GB RDMA block target)
-  12. **Proxmox Backup Server (PBS)** (Automated backups & live restores)
-  13. **ZFS Local Storage & Replication** (256 MB ARC cap, snapshots & node-to-node replication)
-* **Identity, Access & Cloud MDM (3 services):**
-  14. **Active Directory Domain Services & DNS** (`DC01` primary + `DC02` core replica)
-  15. **Microsoft Entra Cloud Sync** (Dual HA agents + MFA & Conditional Access)
-  16. **Microsoft Intune** (MDM & device compliance enforcement)
-* **DevSecOps, Monitoring & Workloads (5 services):**
-  17. **Infisical Secrets Vault** (Node.js + PostgreSQL + Redis)
-  18. **Terraform & Ansible** (Automated IaC & secrets-driven provisioning)
-  19. **Grafana + Prometheus** (Metrics & observability stack)
-  20. **Wazuh SIEM / XDR** (Log ingestion, intrusion detection & Active Response)
-  21. **Web & Reverse Proxy Workloads** (DMZ Nginx/Caddy proxy, Internal App/DB, HA Alpine VM, Guest-Test LXC)
+### Compute & Virtualization (3 services)
+1. **Proxmox VE Cluster** (`pve-01` & `pve-02`)
+2. **High Availability (HA) + Corosync QDevice** (3-vote quorum)
+3. **Windows 11 Managed Endpoint** (`Win11-Client` for domain & compliance testing)
+
+### Networking & Perimeter Security (5 services)
+4. **`pfSense-HQ` Firewall & Router** (5 isolated VLANs, ACLs, NAT)
+5. **`pfSense-Branch` Router** (Remote branch gateway)
+6. **DHCP Services** (VLAN 30 & VLAN 40)
+7. **Site-to-Site VPN** (HQ ↔ Branch tunnel)
+8. **WireGuard Client VPN** (Remote split-tunnel access)
+
+### Shared Storage & Backups (5 services)
+9. **NFS File Storage** (Shared HA VM storage & bulk files)
+10. **iSCSI Block Storage** (5 GB LUN)
+11. **NVMe-oF over Soft-RoCEv2** (5 GB RDMA block target)
+12. **Proxmox Backup Server (PBS)** (Automated backups & live restores)
+13. **ZFS Local Storage & Replication** (256 MB ARC cap, snapshots & node-to-node replication)
+
+### Identity, Access & Cloud MDM (3 services)
+14. **Active Directory Domain Services & DNS** (`DC01` primary + `DC02` core replica)
+15. **Microsoft Entra Cloud Sync** (Dual HA agents + MFA & Conditional Access)
+16. **Microsoft Intune** (MDM & device compliance enforcement)
+
+### DevSecOps, Monitoring & Workloads (5 services)
+17. **Infisical Secrets Vault** (Node.js + PostgreSQL + Redis)
+18. **Terraform & Ansible** (Automated IaC & secrets-driven provisioning)
+19. **Grafana + Prometheus** (Metrics & observability stack)
+20. **Wazuh SIEM / XDR** (Log ingestion, intrusion detection & Active Response)
+21. **Web & Reverse Proxy Workloads** (DMZ Nginx/Caddy proxy, Internal App/DB, HA Alpine VM, Guest-Test LXC)
