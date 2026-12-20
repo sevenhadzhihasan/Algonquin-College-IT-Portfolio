@@ -1,9 +1,5 @@
 # Automated Enterprise Linux Infrastructure Deployment (CedarPeak Technologies)
 
-![Platform](https://shields.io)
-![Automation](https://shields.io)
-![Security](https://shields.io)
-
 ## 1. Executive Summary
 Designed and implemented a **zero-touch, idempotent Infrastructure-as-Code (IaC) deployment suite** on Red Hat Enterprise Linux 8 (RHEL 8) to provision a multi-service corporate server (`srv.cedarpeak.local`) and an automated client validation node.
 
